@@ -1,0 +1,2 @@
+# False positives from agent-kit documentation
+.cursor/rules/dependency-audit.mdc:290
