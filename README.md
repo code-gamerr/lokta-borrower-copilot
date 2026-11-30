@@ -76,6 +76,18 @@ docs/            RULES, RUNS, walkthrough, design plans
 scripts/         Persona CLI
 ```
 
+## Testing & CI
+
+```bash
+npm test              # Run test suite (Vitest)
+npm run lint          # Lint with oxlint
+npm audit             # Check for vulnerabilities
+```
+
+- **Unit tests**: Core engine logic (math, products, assess)
+- **Component tests**: Key React components (Landing, Quiz, Results)
+- **GitHub Actions CI**: Build, test, lint, and security audit on every push/PR
+
 ## Follow-up ready
 
 Change a FOIR or weight in `src/engine/` or `server/ml/riskScore.ts` — UI and AI pick it up without a redesign.
